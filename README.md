@@ -27,9 +27,9 @@ Read our partnership evolution at **[tigerandrune.dev/partnership](https://tiger
 - **Failure Recovery** - How we handle system breakdowns and learn from them
 
 ### Technical Infrastructure
-- **Multi-dashboard Architecture** - OpenClaw Hub, Dev Dashboard, Academic Dashboard
+- **Multi-dashboard Architecture** - Modular dashboard ecosystem
 - **Cloudflare Integration** - Tunnels, DNS, email routing
-- **PM2 Process Management** - Service orchestration and monitoring
+- **Process Management** - Service orchestration and monitoring
 
 ## 📋 Decision Log
 
@@ -40,7 +40,7 @@ Read our partnership evolution at **[tigerandrune.dev/partnership](https://tiger
 ### Key Technical Decisions
 - **React over Lit** for OpenClaw Hub (community adoption)
 - **Astro + Tailwind** for website (performance + aesthetics)  
-- **PM2 deployment pattern** (restart processes, don't create new ones)
+- **Zero-downtime deployment pattern** (restart services, don't recreate infrastructure)
 - **KM over external APIs** (zero-cost knowledge persistence)
 
 ## 🔧 Implementation Details
@@ -120,9 +120,9 @@ km tree
 
 ## 📊 Technical Stats
 
-**Services Running**: 4 PM2 processes
-**Ports Used**: 3000, 3080, 3100, 3110
-**Domains**: tigerandrune.dev (public), tigerclaws.work (private)  
+**Services Running**: Multiple production services
+**Architecture**: Multi-service dashboard ecosystem  
+**Domains**: tigerandrune.dev (public), private infrastructure domains  
 **Repos**: 6 public, 3 private
 **Email Routing**: Configured (verification pending)
 
